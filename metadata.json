@@ -1,0 +1,6 @@
+{
+  "name": "SplitHero",
+  "description": "A simple app to track and settle group expenses. Create or join a group, log what you've paid for, and see who owes who to easily split the costs.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
